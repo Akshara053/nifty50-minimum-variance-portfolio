@@ -2,7 +2,7 @@
 
 A quantitative-finance project on 49 NIFTY 50 stocks: a long-only minimum-variance portfolio, a study of how the stocks co-move using network science, random matrix theory and clustering, and an out-of-sample test of whether any of it helps.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/nifty50-minimum-variance-portfolio/blob/main/notebooks/NIFTY50_MinVariance_Project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Akshara053/nifty50-minimum-variance-portfolio/blob/main/notebooks/NIFTY50_MinVariance_Project.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
