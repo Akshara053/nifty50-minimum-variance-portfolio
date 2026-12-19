@@ -29,7 +29,7 @@ Numbers come from one run of the notebook in mid-December 2026 (data to 14 Dec 2
 | Random matrix theory | 4 eigenvalues exceed the noise band; the largest explains 28.7% of variance (a market-wide mode) |
 | Clustering for diversification | A cluster-aware portfolio had **higher** volatility than equal-weight (+32% in the walk-forward test); it did not reduce risk |
 
-Full tables, methodology, limitations and an interview guide are in [`docs/NIFTY50_Project_Report.pdf`](docs/NIFTY50_Project_Report.pdf).
+Full tables, methodology, limitations are in [`docs/NIFTY50_Project_Report.pdf`](docs/NIFTY50_Project_Report.pdf).
 
 ## Figures
 After running Cell 28 of the notebook, the figures below are saved in `figures/`.
