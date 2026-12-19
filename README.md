@@ -72,7 +72,7 @@ The notebook downloads prices from Yahoo Finance and the official NIFTY 50 const
 | IV. Machine learning | Risk features, PCA, K-Means, Ward hierarchical clustering, cluster-aware portfolio | 23–26 |
 | V. Evaluation | Walk-forward backtest with 5 and 10 basis point transaction costs | 27 |
 
-Design rules followed throughout: no forward-filling of prices; weights, clusters and scalers estimated only from past data in every backtest; fixed random seeds; every optimiser result checked; no number typed by hand.
+Methodological safeguards include no forward-filling of prices, estimation of portfolio weights, clusters and scalers using historical data within each backtest window, fixed random seeds for reproducibility, and validation of optimisation results.
 
 ## Limitations
 - **Survivorship bias:** today's index members are applied to past years, so absolute returns are overstated. Compare strategies with each other, not with real-world returns.
