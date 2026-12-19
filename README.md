@@ -84,7 +84,7 @@ Design rules followed throughout: no forward-filling of prices; weights, cluster
 - Transaction costs are assumed rates; the Sharpe ratio uses a risk-free rate of 0.
 
 ## Development note
-Developed step by step in Google Colab with guidance from an AI assistant (Claude). All results are produced by running the code in the notebook.
+Developed step by step in Google Colab. All results are produced by running the code in the notebook.
 
 ## References
 Markowitz (1952); DeMiguel, Garlappi and Uppal (2009); Ledoit and Wolf (2004); Mantegna (1999); Newman (2006); Blondel et al. (2008); von Luxburg (2007); Marchenko and Pastur (1967); Laloux et al. (1999). Full list in the report.
